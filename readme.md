@@ -5,3 +5,4 @@ feature 2
 change 2 (main)
 feature 3 (feature)
 shared line A
+feature work 1
